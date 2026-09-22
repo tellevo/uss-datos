@@ -1,0 +1,315 @@
+{
+  "origen": "tellevoappdb en asus (192.168.100.14:17432), entorno de desarrollo",
+  "fecha_snapshot": "2026-09-13",
+  "bancos": [
+    {
+      "id": 3,
+      "nombre_corto": "BBVA",
+      "nombre_largo": "BBVA"
+    },
+    {
+      "id": 34,
+      "nombre_corto": "BCI_EMPRESAS",
+      "nombre_largo": "Bci Empresas"
+    },
+    {
+      "id": 33,
+      "nombre_corto": "BCI_PYME",
+      "nombre_largo": "Bci Pyme"
+    },
+    {
+      "id": 2,
+      "nombre_corto": "BICE",
+      "nombre_largo": "Bice"
+    },
+    {
+      "id": 24,
+      "nombre_corto": "BICE_EMPRESAS",
+      "nombre_largo": "BICE Empresas"
+    },
+    {
+      "id": 23,
+      "nombre_corto": "CAJA_LOS_ANDES",
+      "nombre_largo": "Caja los Andes"
+    },
+    {
+      "id": 13,
+      "nombre_corto": "CHILE_EDWARDS",
+      "nombre_largo": "Chile - Edwards Citi"
+    },
+    {
+      "id": 27,
+      "nombre_corto": "CHILE_EMPRESAS",
+      "nombre_largo": "Chile Empresas"
+    },
+    {
+      "id": 12,
+      "nombre_corto": "CONSORCIO",
+      "nombre_largo": "Consorcio"
+    },
+    {
+      "id": 26,
+      "nombre_corto": "CONSORCIO_EMPRESAS",
+      "nombre_largo": "Consorcio Empresas"
+    },
+    {
+      "id": 11,
+      "nombre_corto": "COOPEUCH",
+      "nombre_largo": "Coopeuch"
+    },
+    {
+      "id": 20,
+      "nombre_corto": "COPEC",
+      "nombre_largo": "Copec Pay"
+    },
+    {
+      "id": 22,
+      "nombre_corto": "CORPBANCA",
+      "nombre_largo": "Corpbanca"
+    },
+    {
+      "id": 5,
+      "nombre_corto": "BCI_TBANC_NOVA",
+      "nombre_largo": "Creditos e Inversiones - Tbanc - Nova"
+    },
+    {
+      "id": 14,
+      "nombre_corto": "DESARROLLO",
+      "nombre_largo": "Desarrollo"
+    },
+    {
+      "id": 1,
+      "nombre_corto": "ESTADO",
+      "nombre_largo": "Estado"
+    },
+    {
+      "id": 28,
+      "nombre_corto": "ESTADO_EMPRESAS",
+      "nombre_largo": "Estado Empresas"
+    },
+    {
+      "id": 6,
+      "nombre_corto": "FALABELLA",
+      "nombre_largo": "Falabella"
+    },
+    {
+      "id": 35,
+      "nombre_corto": "GLOBAL_66",
+      "nombre_largo": "Global 66"
+    },
+    {
+      "id": 21,
+      "nombre_corto": "HSBC",
+      "nombre_largo": "HSBC Bank"
+    },
+    {
+      "id": 16,
+      "nombre_corto": "INTERNACIONAL",
+      "nombre_largo": "Internacional"
+    },
+    {
+      "id": 29,
+      "nombre_corto": "INTERNACIONAL_EMPRESAS",
+      "nombre_largo": "Internacional Empresas"
+    },
+    {
+      "id": 4,
+      "nombre_corto": "ITAU",
+      "nombre_largo": "ITAU"
+    },
+    {
+      "id": 36,
+      "nombre_corto": "ITAU_EMPRESAS",
+      "nombre_largo": "Itau Empresas"
+    },
+    {
+      "id": 15,
+      "nombre_corto": "HEROES",
+      "nombre_largo": "Los Heroes"
+    },
+    {
+      "id": 9,
+      "nombre_corto": "MERCADOPAGO",
+      "nombre_largo": "Mercao Pago"
+    },
+    {
+      "id": 17,
+      "nombre_corto": "PARIS",
+      "nombre_largo": "PARIS"
+    },
+    {
+      "id": 25,
+      "nombre_corto": "PREPAGO_LOS_HEROES",
+      "nombre_largo": "Prepago Los Héroes"
+    },
+    {
+      "id": 18,
+      "nombre_corto": "RIPLEY",
+      "nombre_largo": "Ripley"
+    },
+    {
+      "id": 37,
+      "nombre_corto": "ROBO_BANK",
+      "nombre_largo": "Robo Bank Chile"
+    },
+    {
+      "id": 7,
+      "nombre_corto": "SANTANDER",
+      "nombre_largo": "Santander - Banefe"
+    },
+    {
+      "id": 30,
+      "nombre_corto": "SANTANDER_MAS_LUCAS",
+      "nombre_largo": "Santander Mas Lucas"
+    },
+    {
+      "id": 31,
+      "nombre_corto": "SANTANDER_OFFICE_BANKING",
+      "nombre_largo": "Santander Office Banking"
+    },
+    {
+      "id": 8,
+      "nombre_corto": "SCOTIABANK",
+      "nombre_largo": "Scotiabank"
+    },
+    {
+      "id": 40,
+      "nombre_corto": "SCOTIABANK_EMPRESAS",
+      "nombre_largo": "Scotiabank Empresas"
+    },
+    {
+      "id": 19,
+      "nombre_corto": "SECURITY",
+      "nombre_largo": "Security"
+    },
+    {
+      "id": 32,
+      "nombre_corto": "SECURITY_EMPRESAS",
+      "nombre_largo": "Security Empresas"
+    },
+    {
+      "id": 38,
+      "nombre_corto": "SUPER_DIGITAL",
+      "nombre_largo": "Superdigital"
+    },
+    {
+      "id": 39,
+      "nombre_corto": "TAPP_CAJA_LOS_ANDES",
+      "nombre_largo": "TAPP Caja Los Andes"
+    },
+    {
+      "id": 10,
+      "nombre_corto": "TENPO",
+      "nombre_largo": "Tenpo Prepago"
+    }
+  ],
+  "tipo_cuenta": [
+    {
+      "id": 1,
+      "nombre": "Corriente",
+      "descripcion": "Cuenta Corriente"
+    },
+    {
+      "id": 2,
+      "nombre": "Vista",
+      "descripcion": "Cuenta Vista"
+    },
+    {
+      "id": 3,
+      "nombre": "Cuenta Rut",
+      "descripcion": "Cuenta Rut"
+    }
+  ],
+  "empresas": [
+    {
+      "id": 30,
+      "nombre": "El Salto",
+      "dominio": "@v21.cl",
+      "codigo_pais": "CL"
+    },
+    {
+      "id": 68,
+      "nombre": "ROSSELOT",
+      "dominio": "@rosselot.cl",
+      "codigo_pais": "CL"
+    },
+    {
+      "id": 1,
+      "nombre": "Te Llevo",
+      "dominio": "@tellevoapp.cl",
+      "codigo_pais": "CL"
+    },
+    {
+      "id": 26,
+      "nombre": "Pontificia Universidad Católica de Valparaíso",
+      "dominio": "@pucv.cl",
+      "codigo_pais": "CL"
+    },
+    {
+      "id": 82,
+      "nombre": "Universidad San Sebastian",
+      "dominio": "@uss.cl",
+      "codigo_pais": "CL"
+    },
+    {
+      "id": 84,
+      "nombre": "CAIMI",
+      "dominio": "@caimi.cl",
+      "codigo_pais": "CL"
+    },
+    {
+      "id": 69,
+      "nombre": "CAMBIASO",
+      "dominio": "@cambiaso.cl",
+      "codigo_pais": "CL"
+    },
+    {
+      "id": 27,
+      "nombre": "Dimasa",
+      "dominio": "@dimasa.cl",
+      "codigo_pais": "CL"
+    },
+    {
+      "id": 52,
+      "nombre": "EMPRESAS SALCOBRAND",
+      "dominio": "@salcobrand.cl",
+      "codigo_pais": "CL"
+    },
+    {
+      "id": 83,
+      "nombre": "Equifax",
+      "dominio": "@equifax.com",
+      "codigo_pais": "CL"
+    },
+    {
+      "id": 65,
+      "nombre": "INSAMAR",
+      "dominio": "@insamar.cl",
+      "codigo_pais": "CL"
+    },
+    {
+      "id": 10,
+      "nombre": "Interclínica",
+      "dominio": "@interclinica.cl",
+      "codigo_pais": "CL"
+    },
+    {
+      "id": 80,
+      "nombre": "Minrel",
+      "dominio": "@minrel.gob.cl",
+      "codigo_pais": "CL"
+    },
+    {
+      "id": 81,
+      "nombre": "More Value",
+      "dominio": "@morevalue.cl",
+      "codigo_pais": "CL"
+    },
+    {
+      "id": 28,
+      "nombre": "Mutual de Seguros",
+      "dominio": "@mutualdeseguros.cl",
+      "codigo_pais": "CL"
+    }
+  ]
+}

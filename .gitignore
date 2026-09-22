@@ -1,0 +1,14 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.local
+
+# La base de datos de la jornada de captura nunca se versiona:
+# lleva RUT, datos bancarios y direcciones de domicilio de personas reales.
+datos/*.db
+datos/*.db-journal
+datos/*.db-wal
+datos/*.db-shm
+# Respaldos que deja la migración del esquema: mismo contenido sensible.
+datos/*.db.v*
