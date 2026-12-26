@@ -1,5 +1,9 @@
 # AGENTS.md - captura-perfiles
 
+> **Descripcion corta:** Guía para agentes sobre `captura-perfiles` (copia en `uss-datos`), herramienta auxiliar de captura offline de perfiles.
+>
+> **Descripcion larga:** Explica lo que hay que entender antes de tocar el código: independencia del proyecto, nombres de columna físicos de PostgreSQL, convención `captura_`, bloqueo por numeración, espejo de la VUELTA sobre la IDA, coordenadas como TEXT, `Autocomplete` de Google y validaciones de email, celular y RUT. Incluye comandos, regeneración del snapshot de catálogos y lo que queda fuera de alcance.
+
 Herramienta auxiliar, no forma parte de la arquitectura core de Tellevo.
 Captura offline de perfiles de conductor y pasajero con sus tramos de IDA y VUELTA.
 Instalación y uso: `README.md`. Columnas de destino: `docs/columnas-destino.md`.

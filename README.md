@@ -1,5 +1,9 @@
 # captura-perfiles
 
+> **Descripcion corta:** Instalación y uso de `captura-perfiles` (copia en `uss-datos`), página local para capturar perfiles de conductor y pasajero.
+>
+> **Descripcion larga:** Guarda todo en un SQLite local que espeja las tablas reales de Tellevo, para jornadas de inscripción sin acceso al stack. Cubre instalación, configuración del `.env`, el archivo de la jornada, uso, reglas de validación, catálogos con fecha, el volcado posterior y el desarrollo con tests.
+
 Página local para capturar perfiles de conductor y de pasajero de Tellevo, con sus tramos de IDA y
 VUELTA, cuando no se puede levantar el stack del proyecto: una jornada de inscripción en una empresa,
 un notebook sin acceso a la red del proyecto, cualquier máquina prestada.

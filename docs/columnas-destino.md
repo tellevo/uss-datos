@@ -1,5 +1,9 @@
 # Columnas físicas de las tablas de destino
 
+> **Descripcion corta:** Referencia de las columnas físicas de las tablas de destino de `tellevoappdb` (copia en `uss-datos`).
+>
+> **Descripcion larga:** Snapshot del 2026-09-13 de `information_schema.columns` en asus que documenta el hallazgo camelCase en las entidades JPA frente a snake_case en la base, y detalla `usuario_empresa`, `preferencia_persona`, `ruta`, `disponibilidad` y catálogos, con coordenadas como texto y direcciones con copia sin recortar.
+
 Snapshot tomado el **2026-09-13** de `tellevoappdb` en asus (`192.168.100.14:17432`), leyendo
 `information_schema.columns`.
 Es la referencia de la que salen los nombres de las columnas espejo del esquema SQLite.
